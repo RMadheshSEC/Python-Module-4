@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a30aec09-d6fd-4ebc-8acf-a5c76c295b0e" /># Question-1:
+# Question-1:
 # Classes and Objects in Python: Calculate the Area of a Circle
 
 ## 🎯 Aim
